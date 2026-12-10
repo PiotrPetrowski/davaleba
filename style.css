@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #2365af;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+table {
+  width: 1000px;
+  height: 40px;
+  padding: 50px;
+  border-collapse: collapse;
+  text-align: center;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  
+}
+tr:hover {
+  border: 5px lab(38.76% 70.54 -49.32);
+  border-left: #FFFFFF;
+  border-right: #FFFFFF;
+  border-bottom: 2px solid lab(38.76% 70.54 -49.32);
+  border-top: 2px solid lab(38.76% 70.54 -49.32);
+}
+input:hover {
+  border-right: #db10db;
+}
+td:hover {
+  border:1px dotted lab(38.76% 70.54 -49.32);
+}
+img {
+  
+}
+th {
+  background-color: #b9b6b6;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+}
+td {
+  height: 60px;
+  padding: 10px;
+  background-color: #FFFFFF;
+}
